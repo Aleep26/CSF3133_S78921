@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Fixed Side Navigation -->
+    <nav class="sidenav" aria-label="Main sections">
+        <h2>KampusFit</h2>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main">
+
+        <!-- Banner with Transparent Text Overlay -->
+        <header class="banner">
+            <img src="banner.jpg" alt="Students exercising together at KampusFit">
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Every Semester &mdash; Train Together on Campus</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is a student-led fitness club dedicated to helping university students stay active,
+                reduce stress, and build healthy habits. Whether you are a complete beginner or an experienced
+                athlete, our weekly group sessions cover running, strength conditioning, yoga, and HIIT.
+            </p>
+        </section>
+
+        <!-- Coach Profile Card Section -->
+        <section id="coach">
+            <h2>Meet Our Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Coach Amirul Hakim" class="profile-img">
+                <h3>Amirul Hakim</h3>
+                <p class="title">Head Fitness Coach &amp; Certified Trainer</p>
+                <p class="bio">
+                    Specializing in functional fitness and endurance training for students, Coach Amirul
+                    designs fun, safe workouts tailored to every fitness level.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+                </div>
+                <button type="button" id="contactBtn" class="contact-btn">Contact</button>
+            </div>
+        </section>
+
+        <!-- Join Section: Progress Bar & Form on Image -->
+        <section id="join">
+            <h2>Join the Club</h2>
+
+            <!-- Form Completion Progress Bar -->
+            <div class="progress-wrapper">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <p id="percentText" class="percent-text">0%</p>
+                <p id="readyMsg" class="ready-msg"></p>
+            </div>
+
+            <!-- Sign-Up Form Placed Over a Background Image -->
+            <div class="form-bg">
+                <form id="signupForm" class="signup-form">
+                    <h3>Membership Registration</h3>
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" class="form-field" placeholder="Enter your full name" required>
+
+                    <label for="email">E-mail Address</label>
+                    <input type="email" id="email" name="email" class="form-field" placeholder="you@student.umt.edu.my" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="form-field" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="form-field" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="running">Campus Running</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="yoga">Yoga &amp; Stretching</option>
+                        <option value="hiit">HIIT Cardio</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
